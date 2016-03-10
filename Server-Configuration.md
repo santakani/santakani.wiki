@@ -53,6 +53,8 @@ Listen 443
 </VirtualHost>
 ```
 
+> If there are several ssl-enabled vhosts, only put `Listen 443` in file `/etc/apache2/default-server.conf`.
+
 # Folder and file permission
 
 Go to root directory of website and execute:
