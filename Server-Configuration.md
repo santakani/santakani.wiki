@@ -1,3 +1,9 @@
+# Software
+
+DO NOT use Xcache
+```
+sudo zypper remove php5-xcache
+```
 # Apache
 
 Local test server at <http://localhost:8088/>:
