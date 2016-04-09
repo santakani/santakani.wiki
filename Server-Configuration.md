@@ -1,9 +1,75 @@
-# Software
+# Install software
+
+```
+apache2
+apache2-mod_php5
+mariadb
+php5
+php5-openssl
+php5-pdo
+php5-mbstring
+php5-tokenizer
+```
 
 DO NOT use Xcache
 ```
 sudo zypper remove php5-xcache
 ```
+
+# Clone Code
+
+```
+cd /srv/www/
+git clone https://github.com/santakani/santakani.com.git
+```
+
+If server has firewall, use HTTPS instead of SSH.
+
+# Folder and file permission
+
+Go to root directory of website and execute:
+
+```shell
+sudo chgrp -R www storage bootstrap/cache
+sudo chmod -R ug+rwx storage bootstrap/cache
+```
+
+Create laravel log file:
+```
+sudo touch storage/logs/laravel.log
+sudo chown wwwrun:www storage/logs/laravel.log
+```
+
+# Composer
+
+```
+php -r "readfile('https://getcomposer.org/installer');" > composer-setup.php
+php -r "if (hash('SHA384', file_get_contents('composer-setup.php')) === '7228c001f88bee97506740ef0888240bd8a760b046ee16db8f4095c0d8d525f2367663f22a46b48d072c816e7fe19959') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
+php composer-setup.php
+php -r "unlink('composer-setup.php');"
+```
+
+```
+php composer.phar install
+```
+
+# Create .env
+
+```
+APP_ENV=production
+APP_DEBUG=false
+...
+```
+Fill database information.
+
+# Seed up (only for test)
+
+```
+php migrate --seed
+``` 
+
+Then upload test files to `public/storage`.
+
 # Apache
 
 Local test server at <http://localhost:8088/>:
@@ -61,11 +127,7 @@ Listen 443
 
 > If there are several ssl-enabled vhosts, only put `Listen 443` in file `/etc/apache2/default-server.conf`.
 
-# Folder and file permission
-
-Go to root directory of website and execute:
-
-```shell
-sudo chgrp -R www storage bootstrap/cache
-sudo chmod -R ug+rwx storage bootstrap/cache
+Researt Apache:
+```
+sudo systemctl restart apache2
 ```
