@@ -16,6 +16,18 @@ DO NOT use Xcache
 sudo zypper remove php5-xcache
 ```
 
+# MariaDB/MySQL
+
+## Fulltext index optimization
+
+On GNU/Linux `/etc/my.cnf` Edit the file and add
+```
+[mysqld]
+innodb_ft_min_token_size = 1
+```
+
+Now you can search Chinese words with only one character, like "床". See [MariaDB Doc](https://mariadb.com/kb/en/mariadb/xtradbinnodb-server-system-variables/#innodb_ft_min_token_size).
+
 # Clone Code
 
 ```
