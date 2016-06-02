@@ -2,6 +2,23 @@ This page introduces how images was uploaded, stored, managed and served.
 
 ## Database
 
+### Parent
+
+Columns: parent_type(string), parent_id(integer)
+
+Build relationship with parent pages which the image is uploaded to. Parent can be null.
+
+### Weight/Sort Order
+
+Column name: weight
+
+Data type: unsigned integer
+
+Use this column to sort gallery in parent page:
+
+* 0/NULL: ignored from gallery.
+* > 0: sort by weight, larger weight images show at the beginning.
+
 ## File System
 
 ## PHP Model
