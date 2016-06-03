@@ -1,3 +1,5 @@
+# Choose TinyMCE
+
 ## Why we do not use Markdown
 
 Our users might not want to remember a new markup.
