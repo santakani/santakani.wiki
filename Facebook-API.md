@@ -5,3 +5,5 @@
 3. Go to the app consle, open settings page. **App ID** is **FACEBOOK_API_KEY**, and **App Secret** is **FACEBOOK_API_SECRET**.
 4. In left sidebar, click **Add** and select **Facebook Login** to enable OAuth service.
 5. Add the key and secret to `.env` file.
+
+![Imgur](http://i.imgur.com/Q2qRX71.png)
