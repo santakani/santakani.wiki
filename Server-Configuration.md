@@ -42,8 +42,8 @@ If server has firewall, use HTTPS instead of SSH.
 Go to root directory of website and execute:
 
 ```shell
-sudo chgrp -R www storage bootstrap/cache
-sudo chmod -R ug+rwx storage bootstrap/cache
+sudo chgrp -R www storage public/storage bootstrap/cache
+sudo chmod -R ug+rwx storage public/storage bootstrap/cache
 ```
 
 Create laravel log file:
