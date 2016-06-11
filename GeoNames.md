@@ -65,3 +65,523 @@ GeoNames API has rate limits. So we only fetch data from API by click buttons on
 Use getJSON API, example:
 
 http://api.geonames.org/getJSON?geonameId=658225&username=guoyunhe
+
+```json
+{
+  "timezone": {
+    "gmtOffset": 2,
+    "timeZoneId": "Europe/Helsinki",
+    "dstOffset": 3
+  },
+  "bbox": {
+    "east": 25.13096077191538,
+    "south": 60.07255585925447,
+    "north": 60.266493629696534,
+    "west": 24.73993079912962
+  },
+  "asciiName": "Helsinki",
+  "countryId": "660013",
+  "fcl": "P",
+  "srtm3": -32768,
+  "adminId2": "9610677",
+  "adminId3": "658226",
+  "countryCode": "FI",
+  "adminId1": "830709",
+  "lat": "60.16952",
+  "fcode": "PPLC",
+  "continentCode": "EU",
+  "adminCode2": "011",
+  "adminCode3": "091",
+  "adminCode1": "01",
+  "lng": "24.93545",
+  "geonameId": 658225,
+  "toponymName": "Helsinki",
+  "population": 558457,
+  "wikipediaURL": "en.wikipedia.org/wiki/Helsinki",
+  "adminName5": "",
+  "adminName4": "",
+  "adminName3": "Helsinki",
+  "alternateNames": [
+    {
+      "name": "헬싱키",
+      "lang": "ko"
+    },
+    {
+      "name": "ܗܠܣܢܩܝ",
+      "lang": "arc"
+    },
+    {
+      "name": "ሄልሲንኪ",
+      "lang": "am"
+    },
+    {
+      "name": "ヘルシンキ",
+      "lang": "ja"
+    },
+    {
+      "name": "เฮลซิงกิ",
+      "lang": "th"
+    },
+    {
+      "name": "Elsinki",
+      "lang": "wo"
+    },
+    {
+      "name": "Èlzinki",
+      "lang": "ht"
+    },
+    {
+      "name": "Heilsincí",
+      "lang": "ga"
+    },
+    {
+      "name": "HEL",
+      "lang": "iata"
+    },
+    {
+      "name": "Helsėnkis",
+      "lang": "sgs"
+    },
+    {
+      "name": "Helsingfors",
+      "lang": "nn"
+    },
+    {
+      "name": "Helsingfors",
+      "lang": "no"
+    },
+    {
+      "isPreferredName": true,
+      "name": "Helsingfors",
+      "lang": "sv"
+    },
+    {
+      "name": "Helsingi",
+      "lang": "et"
+    },
+    {
+      "name": "Helsingia",
+      "lang": "la"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "af"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "bar"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "br"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "bs"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "da"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "de"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "en"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "es"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "eu"
+    },
+    {
+      "isPreferredName": true,
+      "name": "Helsinki",
+      "lang": "fi"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "fr"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "gd"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "hbs"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "hr"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "hu"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "id"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "io"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "is"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "it"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "lb"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "lv"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "na"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "nds"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "nl"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "oc"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "pl"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "qu"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "ro"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "sk"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "sl"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "sq"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "sw"
+    },
+    {
+      "name": "Helsinki",
+      "lang": "tr"
+    },
+    {
+      "name": "Helsinki"
+    },
+    {
+      "name": "Hel'sinki",
+      "lang": "vep"
+    },
+    {
+      "name": "Ħelsinki",
+      "lang": "mt"
+    },
+    {
+      "name": "Ḥélsinki",
+      "lang": "ast"
+    },
+    {
+      "name": "Hèlsinki",
+      "lang": "ace"
+    },
+    {
+      "name": "Hèlsinki",
+      "lang": "ca"
+    },
+    {
+      "name": "Helsînkî",
+      "lang": "ku"
+    },
+    {
+      "name": "Helsinkis",
+      "lang": "lt"
+    },
+    {
+      "name": "Helsinkium",
+      "lang": "la"
+    },
+    {
+      "name": "Helsinko",
+      "lang": "eo"
+    },
+    {
+      "name": "Helsinky",
+      "lang": "cs"
+    },
+    {
+      "name": "Helsinky",
+      "lang": "fy"
+    },
+    {
+      "name": "Helsinqui",
+      "lang": "gl"
+    },
+    {
+      "name": "Helsinqui",
+      "lang": "nah"
+    },
+    {
+      "name": "Helsínquia",
+      "lang": "pt"
+    },
+    {
+      "name": "Helsset",
+      "lang": "se"
+    },
+    {
+      "name": "http://en.wikipedia.org/wiki/Helsinki",
+      "lang": "link"
+    },
+    {
+      "name": "http://ru.wikipedia.org/wiki/%D0%A5%D0%B5%D0%BB%D1%8C%D1%81%D0%B8%D0%BD%D0%BA%D0%B8",
+      "lang": "link"
+    },
+    {
+      "name": "Khel'sinki",
+      "lang": "ru"
+    },
+    {
+      "name": "Lungsod ng Helsinki",
+      "lang": "tl"
+    },
+    {
+      "isColloquial": true,
+      "name": "Stadi",
+      "lang": "fi"
+    },
+    {
+      "name": "Xelsinki",
+      "lang": "kaa"
+    },
+    {
+      "name": "Xélsinki",
+      "lang": "ug"
+    },
+    {
+      "name": "ہلسنکی",
+      "lang": "ur"
+    },
+    {
+      "name": "ہیلسنکی",
+      "lang": "pnb"
+    },
+    {
+      "name": "ھێلسینکی",
+      "lang": "ckb"
+    },
+    {
+      "name": "هلسنكي",
+      "lang": "ar"
+    },
+    {
+      "name": "هلسینکی",
+      "lang": "fa"
+    },
+    {
+      "name": "هیلسینکی",
+      "lang": "lrc"
+    },
+    {
+      "name": "هلسنڪي",
+      "lang": "sd"
+    },
+    {
+      "name": "هيلسينكى",
+      "lang": "arz"
+    },
+    {
+      "name": "הלסינקי",
+      "lang": "he"
+    },
+    {
+      "name": "העלסינקי",
+      "lang": "yi"
+    },
+    {
+      "name": "Ελσίνκι",
+      "lang": "el"
+    },
+    {
+      "name": "Гельсінкі",
+      "lang": "uk"
+    },
+    {
+      "name": "Горад Хельсінкі",
+      "lang": "be"
+    },
+    {
+      "name": "Хелзинки",
+      "lang": "bg"
+    },
+    {
+      "name": "Хелсинки",
+      "lang": "mk"
+    },
+    {
+      "name": "Хелсинки",
+      "lang": "sr"
+    },
+    {
+      "name": "Ҳелсинкӣ",
+      "lang": "tg"
+    },
+    {
+      "name": "Хельсинки",
+      "lang": "av"
+    },
+    {
+      "name": "Хельсинки",
+      "lang": "ce"
+    },
+    {
+      "name": "Хельсинки",
+      "lang": "cv"
+    },
+    {
+      "name": "Хельсинки",
+      "lang": "kk"
+    },
+    {
+      "name": "Хельсинки",
+      "lang": "koi"
+    },
+    {
+      "name": "Хельсинки",
+      "lang": "kv"
+    },
+    {
+      "name": "Хельсинки",
+      "lang": "ky"
+    },
+    {
+      "name": "Хельсинки",
+      "lang": "mdf"
+    },
+    {
+      "name": "Хельсинки",
+      "lang": "mhr"
+    },
+    {
+      "name": "Хельсинки",
+      "lang": "mrj"
+    },
+    {
+      "name": "Хельсинки",
+      "lang": "os"
+    },
+    {
+      "name": "Хельсинки",
+      "lang": "ru"
+    },
+    {
+      "name": "Хельсинки",
+      "lang": "sah"
+    },
+    {
+      "name": "Хельсинки",
+      "lang": "udm"
+    },
+    {
+      "name": "Һельсинки",
+      "lang": "tt"
+    },
+    {
+      "name": "Хельсинки ош",
+      "lang": "myv"
+    },
+    {
+      "name": "ཧེལ་སིན་ཀི།",
+      "lang": "bo"
+    },
+    {
+      "name": "Հելսինկի",
+      "lang": "hy"
+    },
+    {
+      "name": "ჰელსინკი",
+      "lang": "ka"
+    },
+    {
+      "name": "हेलसिंकी",
+      "lang": "hi"
+    },
+    {
+      "name": "हेलसिंकी",
+      "lang": "mr"
+    },
+    {
+      "name": "हेल्सिन्की",
+      "lang": "ne"
+    },
+    {
+      "name": "ਹੈਲਸਿੰਕੀ",
+      "lang": "pa"
+    },
+    {
+      "name": "ಹೆಲ್ಸಿಂಕಿ",
+      "lang": "kn"
+    },
+    {
+      "name": "எல்சிங்கி",
+      "lang": "ta"
+    },
+    {
+      "name": "ഹെൽസിങ്കി",
+      "lang": "ml"
+    },
+    {
+      "name": "হেলসিঙ্কি",
+      "lang": "bn"
+    },
+    {
+      "name": "ဟယ်လ်ဆင်ကီမြို့",
+      "lang": "my"
+    },
+    {
+      "name": "赫尔辛基",
+      "lang": "zh"
+    },
+    {
+      "name": "赫爾辛基",
+      "lang": "yue"
+    }
+  ],
+  "adminName2": "Helsinki",
+  "name": "Helsinki",
+  "fclName": "city, village,...",
+  "countryName": "Finland",
+  "fcodeName": "capital of a political entity",
+  "adminName1": "Uusimaa"
+}
+```
