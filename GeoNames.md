@@ -62,9 +62,6 @@ Column # | Field | Content | Import?
 
 GeoNames API has rate limits. So we only fetch data from API by click buttons on website. API calls to GeoNames are done by PHP. Only when imported data is older than 30 days, they could be imported again.
 
-## Data to Import
+Use getJSON API, example:
 
-### Country
-
-
-### City
+http://api.geonames.org/getJSON?geonameId=658225&username=guoyunhe
