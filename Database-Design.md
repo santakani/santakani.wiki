@@ -8,7 +8,7 @@
     3. Group by relation. For example, city_id, address, latitude and longitude can be together.
 4. protected columns: parent_type, parent_id, user_id
 5. automatically generated columns: like_count, view_count
-5. timestamps
+6. timestamps
 
 Example: `place` table
 
