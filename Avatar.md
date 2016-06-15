@@ -10,7 +10,7 @@ http://en.gravatar.com/site/implement/images/
 
 avatar_type = upload
 
-avatar_id = <image_id>
+avatar_id = image_id
 
 Find the image model and use "thumb" size as avatar.
 
