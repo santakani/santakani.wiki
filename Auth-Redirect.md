@@ -35,6 +35,12 @@ Only routes that return `redirect()->intended()` can redirect users back to star
 - auth/google
 - auth/twitter
 
+See:
+
+- app/Http/Middleware/RedirectParameter.php
+- resources/views/layout/navbar.blade.php
+- resources/views/auth/modal.blade.php
+
 ## Auth Middleware
 
 When a route was assigned with "auth" middleware, when visiting the page, user will be automatically redirect to login page. After login or register, user will redirect back.
