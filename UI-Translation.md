@@ -59,3 +59,5 @@ file_filter = resources/lang/<lang>/place.php
 source_lang = en
 type = PHP_ARRAY
 ```
+
+Only edit sources manually. Translations should always be edited on Transifex websie.
