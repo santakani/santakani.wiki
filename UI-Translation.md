@@ -47,3 +47,15 @@ tx pull -r santakanicom.common
 # Download specific translation of specific resource
 tx pull -r santakanicom.common -l zh
 ```
+
+Note that push command only works on existing resources on the server. When add new resource:
+
+Step 1: Upload source file on Transifex website. If source file is `place.php` and resource name is `santakanicom.place`.
+
+Step 2: Edit `.tx/config` file, add following:
+```config
+[santakanicom.place]
+file_filter = resources/lang/<lang>/place.php
+source_lang = en
+type = PHP_ARRAY
+```
