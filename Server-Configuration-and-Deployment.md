@@ -29,14 +29,28 @@ You got:
 - php5-pdo (database connection)
 - php5-phar (run composer.phar)
 - php5-tokenizer (code analyzing)
+- SuSEfirewall (security)
 
+**DO NOT USE**
 
-DO NOT use Xcache
+- php5-xcache (cause failure)
+- phpMyAdmin (security issues)
+- WordPress, MediaWiki or Webshop application on the same server (security issues)
+
+## Firewall setup
+
+Rules:
+
+- Enable 80 (apache) and 443 (apache-ssl).
+- Enable 22 (ssh) but only allow trusted IP address access.
+
+SuSEfirewall configuration file example:
+
+```ini
+
 ```
-sudo zypper remove php5-xcache
-```
 
-# MariaDB/MySQL
+## MariaDB/MySQL
 
 ## Fulltext index optimization
 
