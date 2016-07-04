@@ -1,15 +1,35 @@
-# Install software
+This guide shows how to create a fresh new server and deploy code. To run local server for testing and development, see [[Development Environment]].
 
-```
-apache2
-apache2-mod_php5
-mariadb
-php5
-php5-openssl
-php5-pdo
-php5-mbstring
-php5-tokenizer
-```
+## Create a base system
+
+This system only supports GNU/Linux servers. You can either create a VPS or use your own machine. We use openSUSE as example here.
+
+You got:
+
+- operating system
+- root password
+- ssh access or direct access
+
+## Install software
+
+- apache2
+- apache2-mod_php5
+- mariadb
+- mariadb-client
+- mariadb-tools
+- php5
+- php5-ctype (localization)
+- php5-imagick (image process)
+- php5-intl (localization)
+- php5-json (JSON encode/decode)
+- php5-mbstring (unicode)
+- php5-mcrypt (encryption)
+- php5-opcache (object cache, performance)
+- php5-openssl (server to server communication)
+- php5-pdo (database connection)
+- php5-phar (run composer.phar)
+- php5-tokenizer (code analyzing)
+
 
 DO NOT use Xcache
 ```
