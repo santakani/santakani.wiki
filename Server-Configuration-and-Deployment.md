@@ -44,6 +44,12 @@ Rules:
 - Enable 80 (apache) and 443 (apache-ssl).
 - Enable 22 (ssh) but only allow trusted IP address access.
 
+Edit SuSEfirewall config file:
+
+```shell
+vi /etc/sysconfig/SuSEfirewall2
+```
+
 SuSEfirewall configuration file example:
 
 ```ini
@@ -55,6 +61,13 @@ FW_SERVICES_ACCEPT_EXT="177.98.230.11/24,tcp,22 177.98.154.98/24,tcp,22"
 ```
 
 Note: 177.98.230.11/24 is IP range from 177.98.230.0 to 177.98.230.255. You can add your home IP range and company IP range, separated by whitespaces.
+
+Start SuSEfirewall2:
+
+```shell
+systemctl start SuSEfirewall2
+systemctl enable SuSEfirewall2
+```
 
 ## SSH limits
 
