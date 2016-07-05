@@ -47,8 +47,58 @@ Rules:
 SuSEfirewall configuration file example:
 
 ```ini
+FW_CONFIGURATIONS_EXT="apache2 apache2-ssl"
+
+...
+
+FW_SERVICES_ACCEPT_EXT="177.98.230.11/24,tcp,22 177.98.154.98/24,tcp,22"
+```
+
+Note: 177.98.230.11/24 is IP range from 177.98.230.0 to 177.98.230.255. You can add your home IP range and company IP range, separated by whitespaces.
+
+## SSH limits
+
+Though firewall rules have prevented most outside SSH attacks from untrusted IP, we still need to keep in mind that using root login is not safe. Root user has too much power to change everything. But usually we do not need these power. A normal user can avoid some mistakes.
+
+Step 1. Create a user, make home folder to website folder.
+
+```shell
+useradd -g users -p <password> -d /srv/www/santakani -m rabbit
+```
+
+Step 2. Give user sudo permission.
+
+```shell
+visudo
+```
+
+Change to:
 
 ```
+root    ALL=(ALL)       ALL
+rabbit  ALL=(ALL)       ALL
+```
+
+Step 3. Disable root ssh login.
+
+
+```shell
+vi /etc/ssh/sshd_config
+```
+
+Change to:
+
+```
+PermitRootLogin no
+
+...
+
+AllowUsers rabbit
+```
+
+Step 4. Logout and reboot server.
+
+Next time you can login with new user "rabbit".
 
 ## MariaDB/MySQL
 
