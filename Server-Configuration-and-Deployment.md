@@ -179,7 +179,22 @@ php migrate --seed
 
 Then upload test files to `public/storage`.
 
-# Apache
+## Apache
+
+### Prepare SSL key and certification
+
+```shell
+openssl req -newkey rsa:2048 -nodes -keyout santakani.com.key -out santakani.com.csr
+```
+
+Copy the content of `santakani.com.csr` and certify it on [StartSSL](https://www.startssl.com/) website. Download certification files, now you have:
+
+1. santakani.com.key (private key, keep it as a secret!)
+2. santakani.com.csr (public key)
+3. santakani.com.crt (certification)
+4. root_bundle.crt (certification chain)
+
+## Virtual host configuration
 
 Local test server at <http://localhost:8088/>:
 
