@@ -160,7 +160,9 @@ sudo chmod -R ug+rwx storage public/storage bootstrap/cache
 
 Now these folders can be read & write by rabbit user (cli) and www group (web).
 
-# Composer
+## Build
+
+### Composer
 
 See <https://getcomposer.org/download/>
 
@@ -168,7 +170,13 @@ See <https://getcomposer.org/download/>
 php composer.phar install
 ```
 
-# Create .env
+### NPM
+
+```
+npm install
+```
+
+## Create .env
 
 ```
 APP_ENV=production
@@ -177,7 +185,7 @@ APP_DEBUG=false
 ```
 Fill database information.
 
-# Seed up (only for test)
+## Seed up (only for test)
 
 ```
 php migrate --seed
@@ -200,7 +208,7 @@ Copy the content of `santakani.com.csr` and certify it on [StartSSL](https://www
 3. santakani.com.crt (certification)
 4. root_bundle.crt (certification chain)
 
-## Virtual host configuration
+### Virtual host configuration
 
 Local test server at <http://localhost:8088/>:
 
