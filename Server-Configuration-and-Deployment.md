@@ -118,10 +118,10 @@ Next time you can login with new user "rabbit".
 ### Initial setup
 
 ```
-mysql_secure_installation
-
 systemctl start mysql
 systemctl enable mysql
+
+mysql_secure_installation
 ```
 
 ### Fulltext index optimization
@@ -131,6 +131,8 @@ On GNU/Linux `/etc/my.cnf` Edit the file and add
 [mysqld]
 innodb_ft_min_token_size = 1
 ```
+
+Then you need to restart MariaDB and rebuild all fulltext index.
 
 Now you can search Chinese words with only one character, like "床". See [MariaDB Doc](https://mariadb.com/kb/en/mariadb/xtradbinnodb-server-system-variables/#innodb_ft_min_token_size).
 
