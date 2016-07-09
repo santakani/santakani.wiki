@@ -25,6 +25,7 @@ You got:
 - php5-json (JSON encode/decode)
 - php5-mbstring (unicode)
 - php5-mcrypt (encryption)
+- php5-mysql (database connection)
 - php5-opcache (object cache, performance)
 - php5-openssl (server to server communication)
 - php5-pdo (database connection)
