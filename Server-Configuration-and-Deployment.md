@@ -31,7 +31,8 @@ You got:
 - php5-phar (run composer.phar)
 - php5-tokenizer (code analyzing)
 - SuSEfirewall2 (security)
-- git
+- git (deploy code)
+- nodejs (frontend build)
 
 **DO NOT USE**
 
