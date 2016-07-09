@@ -139,6 +139,28 @@ Then you need to restart MariaDB and rebuild all fulltext index.
 
 Now you can search Chinese words with only one character, like "床". See [MariaDB Doc](https://mariadb.com/kb/en/mariadb/xtradbinnodb-server-system-variables/#innodb_ft_min_token_size).
 
+### Create database and user
+
+Login with root and enter `mysql` database:
+
+```shell
+mysql -u root -p mysql
+```
+
+Create new database and user:
+
+```SQL
+CREATE DATABASE santakani;
+GRANT ALL ON santakani.* TO rabbit@localhost IDENTIFIED BY '<password>';
+quit
+```
+
+Test new user and database:
+
+```shell
+mysql -u rabbit -p santakani
+```
+
 ## Clone Code
 
 ```
@@ -174,9 +196,20 @@ php composer.phar install
 
 ```
 npm install
+sudo npm install --global gulp-cli
+gulp --production
 ```
 
-## Create .env
+## .env
+
+```shell
+# Create configuration from template
+cp .env.example .env
+# Generate application key
+php artisan key:generate
+```
+
+Manually modify:
 
 ```
 APP_ENV=production
