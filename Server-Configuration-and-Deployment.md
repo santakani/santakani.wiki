@@ -240,7 +240,9 @@ php migrate
 openssl req -newkey rsa:2048 -nodes -keyout santakani.com.key -out santakani.com.csr
 ```
 
-Copy the content of `santakani.com.csr` and certify it on [StartSSL](https://www.startssl.com/) website. Download certification files, now you have:
+Copy the content of `santakani.com.csr` and certify it on [StartSSL](https://www.startssl.com/) website. **NOTE**: you can ceritfy for www.santakani.com subdomain, then the certificate can be used on both santakani.com and www.santakani.com.
+
+Download certification files, now you have:
 
 1. santakani.com.key (private key, keep it as a secret!)
 2. santakani.com.csr (public key)
@@ -282,20 +284,6 @@ Listen 8088
 Production server with HTTPS <https://santakani.com/>:
 
 ```apache
-#
-# VirtualHost template
-# Note: to use the template, rename it to /etc/apache2/vhost.d/yourvhost.conf. 
-# Files must have the .conf suffix to be loaded.
-#
-# See /usr/share/doc/packages/apache2/README.QUICKSTART for further hints 
-# about virtual hosts.
-#
-# NameVirtualHost statements can be added to /etc/apache2/listen.conf.
-#
-# Almost any Apache directive may go into a VirtualHost container.
-# The first VirtualHost section is used for requests without a known
-# server name.
-#
 <VirtualHost *:80>
     ServerAdmin contact@santakani.com
     ServerName santakani.com
