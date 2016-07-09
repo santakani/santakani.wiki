@@ -30,6 +30,7 @@ You got:
 - php5-phar (run composer.phar)
 - php5-tokenizer (code analyzing)
 - SuSEfirewall2 (security)
+- git
 
 **DO NOT USE**
 
