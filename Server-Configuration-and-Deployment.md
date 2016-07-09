@@ -29,7 +29,7 @@ You got:
 - php5-pdo (database connection)
 - php5-phar (run composer.phar)
 - php5-tokenizer (code analyzing)
-- SuSEfirewall (security)
+- SuSEfirewall2 (security)
 
 **DO NOT USE**
 
