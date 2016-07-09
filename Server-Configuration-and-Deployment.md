@@ -247,6 +247,12 @@ Copy the content of `santakani.com.csr` and certify it on [StartSSL](https://www
 3. santakani.com.crt (certification)
 4. root_bundle.crt (certification chain)
 
+### Enable rewrite mod
+
+```shell
+a2enmod rewrite
+```
+
 ### Virtual host configuration
 
 Local test server at <http://localhost:8088/>:
@@ -280,7 +286,7 @@ Listen 443
 
 <VirtualHost *:443>
    ServerName santakani.com
-   DocumentRoot /srv/www/santakani
+   DocumentRoot /srv/www/santakani/public
    ErrorLog /srv/www/santakani/storage/logs/error.log
    TransferLog /srv/www/santakani/storage/logs/access.log
    SSLEngine on
