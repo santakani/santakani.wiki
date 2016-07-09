@@ -285,61 +285,26 @@ Production server with HTTPS <https://santakani.com/>:
 
 ```apache
 <VirtualHost *:80>
-    ServerAdmin contact@santakani.com
     ServerName santakani.com
     ServerAlias www.santakani.com
+    ServerAdmin contact@santakani.com
 
-    # DocumentRoot: The directory out of which you will serve your
-    # documents. By default, all requests are taken from this directory, but
-    # symbolic links and aliases may be used to point to other locations.
     DocumentRoot /srv/www/santakani/public
 
-    # if not specified, the global error log is used
     ErrorLog /srv/www/santakani/storage/logs/error.log
     CustomLog /srv/www/santakani/storage/logs/access.log combined
 
-    # don't loose time with IP address lookups
     HostnameLookups Off
 
-    # needed for named virtual hosts
     UseCanonicalName Off
 
-    # configures the footer on server-generated documents
     ServerSignature On
 
-    #
-    # This should be changed to whatever you set DocumentRoot to.
-    #
     <Directory "/srv/www/santakani/public">
-    
         DirectoryIndex index.html index.php
-
-        #
-        # Possible values for the Options directive are "None", "All",
-        # or any combination of:
-        #   Indexes Includes FollowSymLinks SymLinksifOwnerMatch ExecCGI MultiViews
-        #
-        # Note that "MultiViews" must be named *explicitly* --- "Options All"
-        # doesn't give it to you.
-        #
-        # The Options directive is both complicated and important.  Please see
-        # http:///httpd.apache.org/docs/2.4/mod/core.html#options
-        # for more information.
-        #
         Options -Indexes +FollowSymLinks
-    
-        #
-        # AllowOverride controls what directives may be placed in .htaccess files.
-        # It can be "All", "None", or any combination of the keywords:
-        #   Options FileInfo AuthConfig Limit
-        #
         AllowOverride All
-    
-        #
-        # Controls who can get stuff from this server.
-        #
         Require all granted
-    
     </Directory>
 
 </VirtualHost>
@@ -354,62 +319,34 @@ Production server with HTTPS <https://santakani.com/>:
 
 <VirtualHost *:443>
 
-    # General setup for the virtual host
-    DocumentRoot "/srv/www/santakani/public"
     ServerName santakani.com
+    ServerAlias www.santakani.com
     ServerAdmin contact@santakani.com
 
-    # Logs
+    DocumentRoot "/srv/www/santakani/public"
+
     ErrorLog /srv/www/santakani/storage/logs/error.log
     CustomLog /srv/www/santakani/storage/logs/access.log combined
 
-    # SSL Engine Switch:
-    # Enable/Disable SSL for this virtual host.
+    HostnameLookups Off
+
+    UseCanonicalName Off
+
+    ServerSignature On
+
     SSLEngine on
 
-    #   You can use per vhost certificates if SNI is supported.
     SSLCertificateFile /etc/apache2/ssl.crt/santakani.com.crt
     SSLCertificateKeyFile /etc/apache2/ssl.key/santakani.com.key
     SSLCertificateChainFile /etc/apache2/ssl.crt/root_bundle.crt
 
-    # Per-Server Logging:
-    # The home of a custom SSL log file. Use this when you want a
-    # compact non-error SSL logfile on a virtual host basis.
     CustomLog /srv/www/santakani/storage/logs/ssl.log ssl_combined
 
-    #
-    # This should be changed to whatever you set DocumentRoot to.
-    #
     <Directory "/srv/www/santakani/public">
-
         DirectoryIndex index.html index.php
-
-        #
-        # Possible values for the Options directive are "None", "All",
-        # or any combination of:
-        #   Indexes Includes FollowSymLinks SymLinksifOwnerMatch ExecCGI MultiViews
-        #
-        # Note that "MultiViews" must be named *explicitly* --- "Options All"
-        # doesn't give it to you.
-        #
-        # The Options directive is both complicated and important.  Please see
-        # http:///httpd.apache.org/docs/2.4/mod/core.html#options
-        # for more information.
-        #
         Options -Indexes +FollowSymLinks
-
-        #
-        # AllowOverride controls what directives may be placed in .htaccess files.
-        # It can be "All", "None", or any combination of the keywords:
-        #   Options FileInfo AuthConfig Limit
-        #
         AllowOverride All
-
-        #
-        # Controls who can get stuff from this server.
-        #
         Require all granted
-
     </Directory>
 
 </VirtualHost>
