@@ -247,10 +247,19 @@ Copy the content of `santakani.com.csr` and certify it on [StartSSL](https://www
 3. santakani.com.crt (certification)
 4. root_bundle.crt (certification chain)
 
-### Enable rewrite mod
+### Enable rewrite mod and SSL
 
 ```shell
 a2enmod rewrite
+a2enmod ssl
+```
+
+```shell
+sudo vi /etc/sysconfig/apache2
+```
+
+```ini
+APACHE_SERVER_FLAGS="SSL"
 ```
 
 ### Virtual host configuration
