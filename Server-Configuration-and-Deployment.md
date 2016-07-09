@@ -137,7 +137,7 @@ Then you need to restart MariaDB and rebuild all fulltext index.
 
 Now you can search Chinese words with only one character, like "床". See [MariaDB Doc](https://mariadb.com/kb/en/mariadb/xtradbinnodb-server-system-variables/#innodb_ft_min_token_size).
 
-# Clone Code
+## Clone Code
 
 ```
 cd /srv/www/
@@ -146,7 +146,15 @@ git clone https://github.com/santakani/santakani.com.git
 
 If server has firewall, use HTTPS instead of SSH.
 
-# Folder and file permission
+## Folder and file permission
+
+Create laravel log file:
+```
+touch storage/logs/laravel.log
+mkdir public/storage
+mkdir public/storage/images
+mkdir public/storage/avatars
+```
 
 Go to root directory of website and execute:
 
@@ -155,20 +163,9 @@ sudo chgrp -R www storage public/storage bootstrap/cache
 sudo chmod -R ug+rwx storage public/storage bootstrap/cache
 ```
 
-Create laravel log file:
-```
-sudo touch storage/logs/laravel.log
-sudo chown wwwrun:www storage/logs/laravel.log
-```
-
 # Composer
 
-```
-php -r "readfile('https://getcomposer.org/installer');" > composer-setup.php
-php -r "if (hash('SHA384', file_get_contents('composer-setup.php')) === '7228c001f88bee97506740ef0888240bd8a760b046ee16db8f4095c0d8d525f2367663f22a46b48d072c816e7fe19959') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
-php composer-setup.php
-php -r "unlink('composer-setup.php');"
-```
+See <https://getcomposer.org/download/>
 
 ```
 php composer.phar install
