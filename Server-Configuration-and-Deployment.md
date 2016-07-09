@@ -240,7 +240,7 @@ php migrate
 openssl req -newkey rsa:2048 -nodes -keyout santakani.com.key -out santakani.com.csr
 ```
 
-Copy the content of `santakani.com.csr` and certify it on [StartSSL](https://www.startssl.com/) website. **NOTE**: you can ceritfy for www.santakani.com subdomain, then the certificate can be used on both santakani.com and www.santakani.com.
+Copy the content of `santakani.com.csr` and certify it on [StartSSL](https://www.startssl.com/) website. **NOTE**: you can request a single certificate for both santakani.com and www.santakani.com.
 
 Download certification files, now you have:
 
