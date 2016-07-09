@@ -252,14 +252,7 @@ Copy the content of `santakani.com.csr` and certify it on [StartSSL](https://www
 ```shell
 a2enmod rewrite
 a2enmod ssl
-```
-
-```shell
-sudo vi /etc/sysconfig/apache2
-```
-
-```ini
-APACHE_SERVER_FLAGS="SSL"
+a2enflag SSL
 ```
 
 ### Virtual host configuration
@@ -289,35 +282,153 @@ Listen 8088
 Production server with HTTPS <https://santakani.com/>:
 
 ```apache
-LoadModule ssl_module modules/mod_ssl.so
+#
+# VirtualHost template
+# Note: to use the template, rename it to /etc/apache2/vhost.d/yourvhost.conf. 
+# Files must have the .conf suffix to be loaded.
+#
+# See /usr/share/doc/packages/apache2/README.QUICKSTART for further hints 
+# about virtual hosts.
+#
+# NameVirtualHost statements can be added to /etc/apache2/listen.conf.
+#
+# Almost any Apache directive may go into a VirtualHost container.
+# The first VirtualHost section is used for requests without a known
+# server name.
+#
+<VirtualHost *:80>
+    ServerAdmin contact@santakani.com
+    ServerName santakani.com
+    ServerAlias www.santakani.com
 
-Listen 443
+    # DocumentRoot: The directory out of which you will serve your
+    # documents. By default, all requests are taken from this directory, but
+    # symbolic links and aliases may be used to point to other locations.
+    DocumentRoot /srv/www/santakani/public
+
+    # if not specified, the global error log is used
+    ErrorLog /srv/www/santakani/storage/logs/error.log
+    CustomLog /srv/www/santakani/storage/logs/access.log combined
+
+    # don't loose time with IP address lookups
+    HostnameLookups Off
+
+    # needed for named virtual hosts
+    UseCanonicalName Off
+
+    # configures the footer on server-generated documents
+    ServerSignature On
+
+    #
+    # This should be changed to whatever you set DocumentRoot to.
+    #
+    <Directory "/srv/www/santakani/public">
+    
+        DirectoryIndex index.html index.php
+
+        #
+        # Possible values for the Options directive are "None", "All",
+        # or any combination of:
+        #   Indexes Includes FollowSymLinks SymLinksifOwnerMatch ExecCGI MultiViews
+        #
+        # Note that "MultiViews" must be named *explicitly* --- "Options All"
+        # doesn't give it to you.
+        #
+        # The Options directive is both complicated and important.  Please see
+        # http:///httpd.apache.org/docs/2.4/mod/core.html#options
+        # for more information.
+        #
+        Options -Indexes +FollowSymLinks
+    
+        #
+        # AllowOverride controls what directives may be placed in .htaccess files.
+        # It can be "All", "None", or any combination of the keywords:
+        #   Options FileInfo AuthConfig Limit
+        #
+        AllowOverride All
+    
+        #
+        # Controls who can get stuff from this server.
+        #
+        Require all granted
+    
+    </Directory>
+
+</VirtualHost>
+
+
+<IfDefine SSL>
+<IfDefine !NOSSL>
+
+##
+## SSL Virtual Host Context
+##
 
 <VirtualHost *:443>
-   ServerName santakani.com
-   DocumentRoot /srv/www/santakani/public
-   ErrorLog /srv/www/santakani/storage/logs/error.log
-   TransferLog /srv/www/santakani/storage/logs/access.log
-   SSLEngine on
-   SSLProtocol all -SSLv2 -SSLv3
-   SSLCipherSuite ALL:!DH:!EXPORT:!RC4:+HIGH:+MEDIUM:!LOW:!aNULL:!eNULL
 
-   SSLCertificateFile   /usr/local/apache/conf/domain.crt(it is from the apache.zip)
-   SSLCertificateKeyFile  /usr/local/apache/conf/private.key
-   SSLCertificateChainFile    /usr/local/apache/conf/1_root_bundle.crt(it is from the apache.zip)
-   CustomLog   /usr/local/apache/logs/ssl_request_log \
-    "%t %h %{SSL_PROTOCOL}x %{SSL_CIPHER}x \"%r\" %b"
+    # General setup for the virtual host
+    DocumentRoot "/srv/www/santakani/public"
+    ServerName santakani.com
+    ServerAdmin contact@santakani.com
 
-    <Directory "/srv/www/santakani/public/">
+    # Logs
+    ErrorLog /srv/www/santakani/storage/logs/error.log
+    CustomLog /srv/www/santakani/storage/logs/access.log combined
+
+    # SSL Engine Switch:
+    # Enable/Disable SSL for this virtual host.
+    SSLEngine on
+
+    #   You can use per vhost certificates if SNI is supported.
+    SSLCertificateFile /etc/apache2/ssl.crt/santakani.com.crt
+    SSLCertificateKeyFile /etc/apache2/ssl.key/santakani.com.key
+    SSLCertificateChainFile /etc/apache2/ssl.crt/root_bundle.crt
+
+    # Per-Server Logging:
+    # The home of a custom SSL log file. Use this when you want a
+    # compact non-error SSL logfile on a virtual host basis.
+    CustomLog /srv/www/santakani/storage/logs/ssl.log ssl_combined
+
+    #
+    # This should be changed to whatever you set DocumentRoot to.
+    #
+    <Directory "/srv/www/santakani/public">
+
         DirectoryIndex index.html index.php
-        Options -Indexes +FollowSymLinks
-        AllowOverride All
-        Require all granted
-    </Directory>
-</VirtualHost>
-```
 
-> If there are several ssl-enabled vhosts, only put `Listen 443` in file `/etc/apache2/default-server.conf`.
+        #
+        # Possible values for the Options directive are "None", "All",
+        # or any combination of:
+        #   Indexes Includes FollowSymLinks SymLinksifOwnerMatch ExecCGI MultiViews
+        #
+        # Note that "MultiViews" must be named *explicitly* --- "Options All"
+        # doesn't give it to you.
+        #
+        # The Options directive is both complicated and important.  Please see
+        # http:///httpd.apache.org/docs/2.4/mod/core.html#options
+        # for more information.
+        #
+        Options -Indexes +FollowSymLinks
+
+        #
+        # AllowOverride controls what directives may be placed in .htaccess files.
+        # It can be "All", "None", or any combination of the keywords:
+        #   Options FileInfo AuthConfig Limit
+        #
+        AllowOverride All
+
+        #
+        # Controls who can get stuff from this server.
+        #
+        Require all granted
+
+    </Directory>
+
+</VirtualHost>
+
+</IfDefine>
+</IfDefine>
+```
 
 Researt Apache:
 ```
