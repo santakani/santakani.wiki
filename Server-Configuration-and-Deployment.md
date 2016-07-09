@@ -19,6 +19,7 @@ You got:
 - mariadb-tools
 - php5
 - php5-ctype (localization)
+- php5-curl (composer download packages)
 - php5-imagick (image process)
 - php5-intl (localization)
 - php5-json (JSON encode/decode)
