@@ -219,13 +219,18 @@ APP_DEBUG=false
 ```
 Fill database information.
 
-## Seed up (only for test)
+## Database build
 
-```
+For test:
+```shell
 php migrate --seed
 ``` 
 
-Then upload test files to `public/storage`.
+for production:
+
+```shell
+php migrate
+```
 
 ## Apache
 
