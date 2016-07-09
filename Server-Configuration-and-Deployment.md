@@ -115,7 +115,16 @@ Next time you can login with new user "rabbit".
 
 ## MariaDB/MySQL
 
-## Fulltext index optimization
+### Initial setup
+
+```
+mysql_secure_installation
+
+systemctl start mysql
+systemctl enable mysql
+```
+
+### Fulltext index optimization
 
 On GNU/Linux `/etc/my.cnf` Edit the file and add
 ```
