@@ -142,27 +142,22 @@ Now you can search Chinese words with only one character, like "床". See [Maria
 
 ```
 cd /srv/www/
-git clone https://github.com/santakani/santakani.com.git
+sudo mkdir santakani
+sudo chown rabbit:users santakani
+git clone https://github.com/santakani/santakani.com.git santakani
 ```
-
-If server has firewall, use HTTPS instead of SSH.
 
 ## Folder and file permission
 
-Create laravel log file:
 ```
 touch storage/logs/laravel.log
 mkdir public/storage
-mkdir public/storage/images
-mkdir public/storage/avatars
-```
 
-Go to root directory of website and execute:
-
-```shell
 sudo chgrp -R www storage public/storage bootstrap/cache
 sudo chmod -R ug+rwx storage public/storage bootstrap/cache
 ```
+
+Now these folders can be read & write by rabbit user (cli) and www group (web).
 
 # Composer
 
