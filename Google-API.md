@@ -1,4 +1,4 @@
-## Create Project and Get API Key
+## Create Project and Get Google+ OAuth API Key
 
 1. Visit <https://console.developers.google.com/> and login with your Google account.
 2. Create a new project. Note: create different projects for production and test server.
@@ -16,3 +16,11 @@ Through Google+ API, you get user's Google+ ID. It is a very long integer, even 
 These IDs are not not always small integers. Though Facebook and Twitter still have small numeric IDs.
 
 We do not treat them as numbers. We do not compare their value large or small. We only use them as keys to find user. It is much like what we do to email address. So using VARCHAR is absolutely okay. And VARCHAR is long enough to store any of those IDs.
+
+## Google Analytics
+
+<https://analytics.google.com/>
+
+## Google Search Console
+
+<https://www.google.com/webmasters/>
