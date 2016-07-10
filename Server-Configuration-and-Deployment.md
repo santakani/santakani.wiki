@@ -162,7 +162,27 @@ Test new user and database:
 mysql -u rabbit -p santakani
 ```
 
-## Clone Code
+## PHP
+
+Upload large image need to extend file upload and post size of PHP.
+
+```
+sudo vi /etc/php5/apache2/php.ini
+```
+
+```ini
+; Maximum allowed size for uploaded files.
+upload_max_filesize = 32M
+
+...
+
+; Must be greater than or equal to upload_max_filesize
+post_max_size = 32M
+```
+
+## Website Installation
+
+### Clone Code
 
 ```
 cd /srv/www/
@@ -171,7 +191,7 @@ sudo chown rabbit:users santakani
 git clone https://github.com/santakani/santakani.com.git santakani
 ```
 
-## Folder and file permission
+### Folder and file permission
 
 ```
 touch storage/logs/laravel.log
@@ -183,8 +203,6 @@ sudo chmod -R ug+rwx storage public/storage bootstrap/cache
 
 Now these folders can be read & write by rabbit user (cli) and www group (web).
 
-## Build
-
 ### Composer
 
 See <https://getcomposer.org/download/>
@@ -193,7 +211,7 @@ See <https://getcomposer.org/download/>
 php composer.phar install
 ```
 
-### NPM
+### NPM and Gulp
 
 ```
 npm install
@@ -201,7 +219,7 @@ sudo npm install --global gulp-cli
 gulp --production
 ```
 
-## .env
+### .env
 
 ```shell
 # Create configuration from template
@@ -219,7 +237,7 @@ APP_DEBUG=false
 ```
 Fill database information.
 
-## Database build
+### Database build
 
 For test:
 ```shell
