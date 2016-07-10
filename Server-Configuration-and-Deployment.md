@@ -300,22 +300,13 @@ Production server with HTTPS <https://santakani.com/>:
 
     ServerSignature On
 
-    <Directory "/srv/www/santakani/public">
-        DirectoryIndex index.html index.php
-        Options -Indexes +FollowSymLinks
-        AllowOverride All
-        Require all granted
-    </Directory>
+    Redirect permanent / https://santakani.com/
 
 </VirtualHost>
 
 
 <IfDefine SSL>
 <IfDefine !NOSSL>
-
-##
-## SSL Virtual Host Context
-##
 
 <VirtualHost *:443>
 
