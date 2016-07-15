@@ -7,6 +7,30 @@ We have a translation project on Transifex: https://www.transifex.com/santakani/
 3. Start to translate.
 4. Review translation.
 
+## Language priority
+
+Source language: English
+
+Primary languages:
+
+- Finnish
+- Swedish
+- Chinese
+
+Secondary languages:
+
+- Portuguese
+- Spanish
+- French
+- German
+
+Other languages in plan:
+
+- Japanese
+- Korean
+- Russian
+- Arabian
+
 ## Source code intergration
 
 Install transifex client:
