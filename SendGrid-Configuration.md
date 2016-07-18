@@ -14,3 +14,16 @@ CNAME | mail          | u3408253.wl004.sendgrid.net              | 1 Hour
 CNAME | s1._domainkey | s1.domainkey.u3408253.wl004.sendgrid.net | 1 Hour
 CNAME | s2._domainkey | s2.domainkey.u3408253.wl004.sendgrid.net | 1 Hour
 TXT   | @             | v=spf1 include:_spf.google.com include:sendgrid.net ~all | 1 Hour
+
+## Step 4: website server settings
+
+Edit .env:
+
+```
+MAIL_DRIVER=smtp
+MAIL_HOST=smtp.sendgrid.net
+MAIL_PORT=587
+MAIL_USERNAME=yourusername
+MAIL_PASSWORD=yourpassword
+MAIL_ENCRYPTION=tls
+```
