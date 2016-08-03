@@ -21,6 +21,17 @@ Use this column to sort gallery in parent page:
 
 ## File System
 
+Imagick generates following image sizes:
+
+File name  | Size        | Crop to square | Exist
+-----------|-------------|----------------|--------
+thumb      | 300x300px   | Yes            | Yes
+bigthumb   | 600x600px   | Yes            | Depends (>300px)
+small      | 300x300px   | No             | Depends (>300px)
+medium     | 600x600px   | No             | Depends (>600px)
+large      | 1200x1200px | No             | Depends (>300px)
+full       | orginal size| No             | Yes
+
 ## PHP Model
 
 ## API
