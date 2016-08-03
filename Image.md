@@ -26,10 +26,10 @@ Imagick generates following image sizes:
 File name  | Size        | Crop to square | Exist
 -----------|-------------|----------------|--------
 thumb      | 300x300px   | Yes            | Yes
-bigthumb   | 600x600px   | Yes            | Depends (>300px)
-small      | 300x300px   | No             | Depends (>300px)
-medium     | 600x600px   | No             | Depends (>600px)
-large      | 1200x1200px | No             | Depends (>300px)
+largethumb | 600x600px   | Yes            | Depends (width >= 600px and height >= 600px)
+small      | 300x300px   | No             | Depends (width > 300px or height > 300px)
+medium     | 600x600px   | No             | Depends (width > 600px or height > 600px)
+large      | 1200x1200px | No             | Depends (width > 1200px or height > 1200px)
 full       | orginal size| No             | Yes
 
 ## PHP Model
