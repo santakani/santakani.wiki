@@ -203,7 +203,12 @@ sudo chgrp -R www storage public/storage bootstrap/cache
 sudo chmod -R ug+rwx storage public/storage bootstrap/cache
 ```
 
-Now these folders can be read & write by rabbit user (cli) and www group (web).
+Now these folders can be read & write by rabbit user (cli) and www group (web). But new files and folders uploaded/created will still belong to wwwrun user. When you need to override these files, run:
+
+```
+sudo chown -R rabbit storage public/storage bootstrap/cache
+```
+
 
 ### Composer
 
