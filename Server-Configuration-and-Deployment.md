@@ -193,6 +193,8 @@ git clone https://github.com/santakani/santakani.com.git santakani
 
 ### Folder and file permission
 
+Storage folders, which are can be R/W by apache(wwwrun:www) and cmmand line(rabbit:users), has a permission of 775 (folders) or 664 (files). Owner is rabbit, group is www -- rabbit:www.
+
 ```
 touch storage/logs/laravel.log
 mkdir public/storage
