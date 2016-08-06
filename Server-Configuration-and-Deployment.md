@@ -203,12 +203,15 @@ sudo chgrp -R www storage public/storage bootstrap/cache
 sudo chmod -R ug+rwx storage public/storage bootstrap/cache
 ```
 
-Now these folders can be read & write by rabbit user (cli) and www group (web). But new files and folders uploaded/created will still belong to wwwrun user. When you need to override these files, run:
+Now these folders can be read & write by rabbit user (cli) and www group (web).
+
+But new files and folders uploaded/created will still belong to wwwrun:www/rabbit:users. You can run this command before modify files:
 
 ```
-sudo chown -R rabbit storage public/storage bootstrap/cache
+php artisan reset-file-permission rabbit
 ```
 
+You need to provide **root** password.
 
 ### Composer
 
