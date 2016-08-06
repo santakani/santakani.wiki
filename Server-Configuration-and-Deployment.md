@@ -191,27 +191,27 @@ sudo chown rabbit:users santakani
 git clone https://github.com/santakani/santakani.com.git santakani
 ```
 
-### Folder and file permission
-
-Storage folders, which are can be R/W by apache(wwwrun:www) and cmmand line(rabbit:users), has a permission of 775 (folders) or 664 (files). Owner is rabbit, group is www -- rabbit:www.
+### Create files and folders
 
 ```
 touch storage/logs/laravel.log
 mkdir public/storage
-
-sudo chgrp -R www storage public/storage bootstrap/cache
-sudo chmod -R ug+rwx storage public/storage bootstrap/cache
 ```
 
-Now these folders can be read & write by rabbit user (cli) and www group (web).
+### Folder and file permission
 
-But new files and folders uploaded/created will still belong to wwwrun:www/rabbit:users. You can run this command before modify files:
+Storage folders, which are can be R/W by apache(wwwrun:www) and cmmand line(rabbit:users), has a permission of 775 (folders) or 664 (files). Owner is rabbit, group is www -- rabbit:www.
+
+You can run this command:
 
 ```
 php artisan reset-file-permission rabbit www
 ```
 
-First parameter is the user name you are using. Second parameter is the group of apache. You need to provide **root** password.
+First parameter is the user name you are using (default is current user). Second parameter is the group of apache (default is www). You need to provide **root** password.
+
+
+But new files and folders uploaded/created will still belong to wwwrun:www/rabbit:users. You might have to run the command again and again in future.
 
 ### Composer
 
