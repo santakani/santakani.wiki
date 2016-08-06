@@ -208,10 +208,10 @@ Now these folders can be read & write by rabbit user (cli) and www group (web).
 But new files and folders uploaded/created will still belong to wwwrun:www/rabbit:users. You can run this command before modify files:
 
 ```
-php artisan reset-file-permission rabbit
+php artisan reset-file-permission rabbit www
 ```
 
-You need to provide **root** password.
+First parameter is the user name you are using. Second parameter is the group of apache. You need to provide **root** password.
 
 ### Composer
 
