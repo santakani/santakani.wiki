@@ -1,13 +1,20 @@
 # Database scheme
 
+Table: activity_log
+
 Column      | Type  | Description
 ------------|-------|-------------
 id          | INT   | Primary key
-action      | VCHAR | For example "user.login", "designer.create", "place.edit"
+action      | VCHAR | For example "login", "create", "edit"
+message     | TEXT  | Text message of the activity. English only
+metadata    | TEXT  | JSON of metadata
+level       | TINYINT | Importance level of log, 0 - 255
 user_id     | INT   | ID of user who do the operation
 target_type | VCHAR | Target model of the operation
 target_id   | INT   | Target model of the operation
-message     | TEXT  | Text message of the activity. English only
+created_at  | TIMESTAMP |
+updated_at  | TIMESTAMP |
+
 
 # HTTP routes
 
@@ -19,11 +26,14 @@ GET /admin/log/2190
 
 # Actions
 
-login
-create
-edit
-delete
-transfer
-receive
-like
-comment
+Action      | Level | Message        | Metadata
+------------|-------|----------------|----------
+login       | 50    | XXX logged in. | {"ip":"187.111.167.21","client":"web"}
+create      | 150   |
+edit        | 100   |
+trash       | 150   |
+restore     | 150   |
+delete      | 200   |
+transfer    | 150   |
+like        | 50    |
+comment     | 50    |
