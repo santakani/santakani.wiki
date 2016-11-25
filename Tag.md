@@ -1,3 +1,37 @@
+## Main Tags
+
+### Categories
+
+- Clothing
+- Decoration
+- Fashion
+- Furniture
+- Graphics
+- Illustration
+- Jewelry
+- Textiles
+
+### Materials
+
+- Bamboo
+- Bronze
+- Glass
+- Gold
+- Plastic
+- Silver
+- Stone
+- Steel
+- Wood
+  - Polywood
+
+### Users
+
+- Woman
+- Man
+- Teenager
+- Kid
+- Baby
+
 ## Tag Level
 
 The tag table has a `level` field, which contains an integer between 0 - 255 (TINYINT). Default value is 0. It can be used to sort the priority of tag.
