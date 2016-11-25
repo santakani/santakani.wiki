@@ -2,6 +2,7 @@
 
 ### Categories
 
+- Ceramics
 - Clothing
 - Decoration
 - Fashion
@@ -9,6 +10,7 @@
 - Graphics
 - Illustration
 - Jewelry
+- Tableware
 - Textiles
 
 ### Materials
