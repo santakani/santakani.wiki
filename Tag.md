@@ -2,21 +2,52 @@
 
 ### Categories
 
-- Ceramics
 - Clothing
+  - Knitware
 - Decoration
+  - Carpet
+  - Curtain
+  - Lamp
 - Fashion
 - Furniture
+  - Chair
+    - Office chair
+  - Desk
+  - Table
 - Graphics
 - Illustration
+- Kitchenware
+  - Cooker
+  - Tableware
+    - Dish
+    - Cup
+    - Teaware
 - Jewelry
-- Tableware
+  - Bracelet
+  - Earrings
+  - Necklace
+  - Ring
 - Textiles
+
+### Functions
+
+- Container
+- Decoration
+- Heating
+- Holiday
+- Lighting
+- Wedding
+
+### Environment
+
+- Home
+- Office
 
 ### Materials
 
 - Bamboo
 - Bronze
+- Ceramics
 - Glass
 - Gold
 - Plastic
