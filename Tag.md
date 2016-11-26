@@ -3,7 +3,7 @@
 ### Categories
 
 - Clothing
-  - Knitware
+  - Knitwear
 - Decoration
   - Carpet
   - Curtain
