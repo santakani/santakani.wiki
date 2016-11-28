@@ -1,3 +1,11 @@
+## Tagging Guidelines
+
+1. **Create based on needs**. If we have designers who design chairs, create "Chair" tag. If we do not have designers who make swords, do not create "Sword" tag.
+2. **Use singular noun**. Use "Cup" for tagging cups. Only use plural for paired items, like glasses, shoes.
+3. **Not too specific**. Bad examples: red socks, pure wool sweater, solid wood table.
+4. **Not too general**. Bad examples: good, beautiful, timeless, creative. Good examples: cute, cartoon, classic.
+5. **Not too close**. Cap/hat, cup/mug, are too close to each other. In this case, combine them into one, name it as "Earrings/Eardrops" if earrings and eardrops are different or "Cup" if cup includes mug.
+
 ## Main Tags
 
 ### Categories
