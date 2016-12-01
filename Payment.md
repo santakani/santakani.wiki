@@ -1,5 +1,11 @@
 We plan to use PayPal as payment solution.
 
+## Database
+
+table payment
+
+table purchase (item x quantity)
+
 ## Implementation Difficulties
 
 1. Shipment costs.
