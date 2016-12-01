@@ -12,6 +12,13 @@ table purchase (item x quantity)
 2. Shopping cart.
 3. Return and refund.
 
+## Price
+
+Problems:
+
+1. How to convert currency?
+2. What if currency rates or prices changed when refund?
+
 ## Ship Cost Calculate
 
 ```
@@ -19,6 +26,10 @@ From Country:       Finland
 National ship:      20 EUR
 International ship: 45 EUR
 ```
+
+Problem:
+
+1. How to combine ship cost of items from the same designer?
 
 ## Tax
 
