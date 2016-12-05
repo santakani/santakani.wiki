@@ -16,12 +16,27 @@ design_purchase table
 - currency
 - quantity
 - payment_id
+- user_id
 - created_at
 - updated_at
 
 payment table
-
-table purchase (item x quantity)
+- id
+- total
+- currency
+- method (paypal/credit_card)
+- paypal_payment_id
+- paypal_user_id
+- credit_card_number
+- credit_card_type
+- credit_card_expire_month
+- credit_card_expire_year
+- credit_card_first_name
+- credit_card_last_name
+- user_id
+- status
+- created_at
+- updated_at
 
 ```
 
