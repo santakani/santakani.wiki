@@ -1,5 +1,7 @@
 We plan to use PayPal as payment solution.
 
+[PayPal RESTful API](https://developer.paypal.com/docs/integration/direct/rest-payments-overview/)
+
 ## Database
 
 ```
