@@ -2,9 +2,28 @@ We plan to use PayPal as payment solution.
 
 ## Database
 
-table payment
+```
+user table (new columns)
+- phone
+- ship_address
+- ship_postcode
+- ship_city_id
+
+design_purchase table
+- id
+- design_id
+- price
+- currency
+- quantity
+- payment_id
+- created_at
+- updated_at
+
+payment table
 
 table purchase (item x quantity)
+
+```
 
 ## Implementation Difficulties
 
