@@ -14,3 +14,9 @@ extract archive and copy `image` folder to `public/storage`.
 Test user
 - Username: yunhe.guo@example.com
 - Password: abcd123456
+
+# See Also
+
+- https://github.com/fzaninotto/Faker
+- https://source.unsplash.com/
+- http://loripsum.net/
