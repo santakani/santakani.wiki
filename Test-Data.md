@@ -11,9 +11,14 @@ and then download test image files:
 
 extract archive and copy `image` folder to `public/storage`.
 
-Test user
-- Username: yunhe.guo@example.com
-- Password: abcd123456
+# Test User Account
+
+Role        | Email address      | Password
+------------|--------------------|-------------------
+Admin       | admin@example.com  | abcd123456
+Editor      | editor@example.com | abcd123456
+User        | user@example.com   | abcd123456
+
 
 # See Also
 
