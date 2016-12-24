@@ -13,12 +13,24 @@ extract archive and copy `image` folder to `public/storage`.
 
 # Test User Account
 
-Role        | Email address      | Password
-------------|--------------------|-------------------
-Admin       | admin@example.com  | abcd123456
-Editor      | editor@example.com | abcd123456
-User        | user@example.com   | abcd123456
+Role   | Email address      | Password
+-------|--------------------|-----------
+Admin  | admin@example.com  | abcd123456
+Editor | editor@example.com | abcd123456
+User   | user@example.com   | abcd123456
 
+# Amount of Test Objects
+
+Type      | Amount
+----------|--------
+User      | 50
+Tag       | 50
+Image     | ~1000
+Design    | 50
+Designer  | 50
+Place     | 50
+Story     | 50
+Like      | ~1000
 
 # See Also
 
