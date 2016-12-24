@@ -11,7 +11,7 @@ and then download test image files:
 
 extract archive and copy `image` folder to `public/storage`.
 
-# Test User Account
+# Test User Accounts
 
 Role   | Email address      | Password
 -------|--------------------|-----------
