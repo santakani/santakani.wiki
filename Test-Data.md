@@ -28,7 +28,7 @@ Tag       | 50
 Image     | ~1000
 City      | 68 (Only Finland)
 Country   | 54 (Only Europe)
-Design    | 50
+Design    | ~250
 Designer  | 50
 Place     | 50
 Story     | 50
