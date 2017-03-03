@@ -21,10 +21,12 @@ design_id | INT     |
 type      | VARCHAR | color, size, material, custom
 
 Table `option_translation`:
+
 Name      | Type    | Values
 ----------|---------|--------
 id        | INT     |
 option_id | INT     |
+lang      | VARCHAR |
 name      | VARCHAR |
 
 Table `option_value` and model `OptionValue`:
@@ -40,6 +42,7 @@ Name            | Type    | Values
 ----------------|---------|--------
 id              | INT     |
 option_value_id | INT     |
+lang            | VARCHAR |
 name            | VARCHAR |
 
 ### Use JSON
