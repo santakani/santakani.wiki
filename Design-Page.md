@@ -10,6 +10,40 @@ Support custom currency and price in EUR will be automatically generated upon ra
 
 ## Options
 
+### Use tables
+
+Table `option` and model `Option`:
+
+Name      | Type    | Values
+----------|---------|--------
+id        | INT     |
+design_id | INT     |
+type      | VARCHAR | color, size, material, custom
+
+Table `option_translation`:
+Name      | Type    | Values
+----------|---------|--------
+id        | INT     |
+option_id | INT     |
+name      | VARCHAR |
+
+Table `option_value` and model `OptionValue`:
+
+Name      | Type    | Values
+----------|---------|--------
+id        | INT     |
+option_id | INT     |
+
+Table `option_value_translation`:
+
+Name            | Type    | Values
+----------------|---------|--------
+id              | INT     |
+option_value_id | INT     |
+name            | VARCHAR |
+
+### Use JSON
+
 Database column: options
 
 Options are stored as JSON. We provide 3 most often used options: color, size, material. Color and size options are useful for clothing. Material option is useful in jewelry.
