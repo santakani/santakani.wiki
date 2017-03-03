@@ -31,10 +31,14 @@ name      | VARCHAR |
 
 Table `option_value` and model `OptionValue`:
 
-Name      | Type    | Values
-----------|---------|--------
-id        | INT     |
-option_id | INT     |
+Name      | Type         | Values
+----------|--------------|--------
+id        | INT          |
+option_id | INT          |
+image_id  | INT          |
+design_id | INT          | If this option link to another design
+price_add | DECIMAL(8,2) | Add or sub from base price 3.00, -5.99
+value     | VARCHAR      | Color: #88f7d3
 
 Table `option_value_translation`:
 
